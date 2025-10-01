@@ -1,0 +1,223 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+header {
+    background-color: #ffd700; 
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    padding: 5px 10px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: blue;
+}
+
+
+h1 {
+    color: #4CAF50; 
+    text-align: center;
+    padding-top: 20px;
+}
+
+.subtitulo {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 1.2em;
+    color: #666;
+}
+
+
+.bolos-galeria {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 50px;
+}
+
+.bolo-item {
+    text-align: center;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.bolo-item img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover; 
+    border: 5px solid #4CAF50; 
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.nome-bolo {
+    margin: 10px 0 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+.preco {
+    display: block; 
+    margin-bottom: 15px;
+    color: #e91e63; /
+}
+
+.btn-detalhes {
+    display: inline-block;
+    background-color: #ff9800; 
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-detalhes:hover {
+    background-color: #f57c00;
+}
+
+.historia-loja {
+    background-color: #e0f7fa; 
+    padding: 40px;
+    text-align: center;
+}
+
+.historia-loja h2 {
+    color: #00838f;
+    margin-bottom: 20px;
+}
+
+.historia-texto {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: justify;
+}
+
+.historia-texto p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+footer p {
+    margin-bottom: 10px;
+    font-size: 0.9em;
+}
+
+footer ul {
+    justify-content: center;
+    margin-top: 10px;
+}
+
+footer a {
+    color: #ffd700;
+    text-decoration: none;
+}
+/* ESTILOS PARA A PÁGINA DE CADASTRO */
+
+.container-form {
+    max-width: 500px; 
+    margin: 40px auto; 
+    padding: 20px;
+    padding: 20px;
+    background-color: #fffaf0; 
+    border: 1px solid #ffcc80;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.campo-form {
+    margin-bottom: 20px;
+}
+
+.campo-form label {
+    display: block; 
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+.campo-form input[type="text"],
+.campo-form input[type="email"],
+.campo-form input[type="password"],
+.campo-form input[type="tel"] {
+    width: 100%; 
+    border-radius: 6px;
+    font-size: 1em;
+    transition: border-color 0.3s;
+}
+
+.campo-form input:focus {
+    border-color: #ff9800; 
+}
+
+.btn-submit {
+    width: 100%;
+    background-color: #4CAF50;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.1s;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-submit:hover {
+    background-color: #43a047;
+}
+
+.btn-submit:active {
+    transform: scale(0.98); 
+}
+.cenoura {
+    position: right;
+    left: 0;
+    width: 200px;
+    height: 150px;
+    object-fit: cover; 
+    border: 5px solid #4CAF50;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    display: block; 
+}
+.choco{
+    position: relative;
+    left: 0;
+     width: 200px;
+    height: 150px;
+    object-fit: cover; 
+    border: 5px solid #4CAF50;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    display: block; 
+}
